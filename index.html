@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lernpfade</title>
+<meta name="description" content="Alle Lernpfade auf einen Blick: Deutsch, Englisch, Spanisch, Französisch, Digitale Grundbildung und der Textsortenatlas.">
+<meta name="apple-mobile-web-app-title" content="Lernpfade">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23245c9e'/%3E%3Cpath d='M22 74C22 50 78 56 78 28' fill='none' stroke='white' stroke-width='9' stroke-linecap='round'/%3E%3Ccircle cx='22' cy='76' r='9' fill='white'/%3E%3Ccircle cx='78' cy='26' r='9' fill='white'/%3E%3C/svg%3E">
+<style>
+:root{color-scheme:light dark;--bg:#f6f5f1;--card:#fff;--ink:#1d2229;--soft:#525a66;--line:#dedbd2;--link:#245c9e}
+@media (prefers-color-scheme:dark){:root{--bg:#14171c;--card:#1d222a;--ink:#eceef2;--soft:#aab2bf;--line:#323945;--link:#8cbcf5}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:0 16px}
+main,header,footer{max-width:900px;margin:0 auto}
+header{padding:40px 0 8px}
+h1{font-size:clamp(2rem,6vw,2.7rem);line-height:1.15}
+header p{color:var(--soft);margin-top:8px}
+h2{font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;color:var(--soft);margin:32px 0 12px}
+ul{list-style:none;display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr))}
+li{display:flex}
+.card{flex:1;display:block;background:var(--card);border:1px solid var(--line);border-top:6px solid var(--c);border-radius:14px;padding:18px;color:inherit;text-decoration:none;transition:transform .12s,box-shadow .12s}
+.card:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgb(0 0 0 / .12)}
+.card:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+.card strong{display:block;font-size:1.25rem;line-height:1.3}
+.card span{display:block;color:var(--soft);font-size:.95rem;margin-top:6px}
+.tipp{margin-top:28px;color:var(--soft);font-size:.95rem}
+footer{border-top:1px solid var(--line);margin-top:28px;padding:16px 0 40px;font-size:.88rem;color:var(--soft)}
+footer a{color:var(--link)}
+summary{cursor:pointer}
+details p{margin-top:10px}
+footer>p{margin-top:12px}
+@media (prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Lernpfade</h1>
+  <p>Wähle aus, was du üben möchtest.</p>
+</header>
+<main>
+  <section aria-labelledby="us">
+    <h2 id="us">Unterstufe</h2>
+    <ul>
+      <li><a class="card" style="--c:#c0392b" href="https://schmidh2.github.io/deutsch-unterstufe-lernpfad/"><strong>Deutsch</strong><span>Grammatik, Rechtschreibung, Textsorten, Lesen, Präsentieren</span></a></li>
+      <li><a class="card" style="--c:#2b6cb0" href="https://schmidh2.github.io/englisch-unterstufe-lernpfad/"><strong>Englisch</strong><span>Lernpfad, Vokabeln und Verben, mit Vorlesen</span></a></li>
+      <li><a class="card" style="--c:#d98600" href="https://schmidh2.github.io/spanisch-unterstufe-lernpfad/"><strong>Spanisch</strong><span>Lernpfad, Vokabeln und Konjugieren, mit Vorlesen</span></a></li>
+      <li><a class="card" style="--c:#2f855a" href="https://schmidh2.github.io/digitale-grundbildung-lernpfad/"><strong>Digitale Grundbildung</strong><span>iPad, Office, Programmieren, Sicherheit, KI, 3D-Druck</span></a></li>
+    </ul>
+  </section>
+  <section aria-labelledby="os">
+    <h2 id="os">Oberstufe</h2>
+    <ul>
+      <li><a class="card" style="--c:#6b46c1" href="https://schmidh2.github.io/Textsortenatlas/"><strong>Textsortenatlas</strong><span>Die 7 Textsorten der Deutsch-Matura, Stilmittel, Zitieren, Zeitplan</span></a></li>
+      <li><a class="card" style="--c:#0f7c8c" href="https://schmidh2.github.io/franzoesisch-lernpfad/"><strong>Französisch</strong><span>Wahlpflichtfach 6.–8. Klasse: Vokabeln und Konjugieren, mit Vorlesen</span></a></li>
+    </ul>
+  </section>
+  <p class="tipp">Tipp für das iPad: Teilen-Symbol antippen und „Zum Home-Bildschirm“ wählen, dann startest du alle Lernpfade mit einem Fingertipp.</p>
+</main>
+<footer>
+  <details>
+    <summary>Datenschutz und Offenlegung</summary>
+    <p><b>Kurz gesagt:</b> Diese Seite hat keine Konten, keine Cookies, keine Werbung und kein Tracking. Sie speichert nichts.</p>
+    <p><b>Hosting:</b> Die Seite liegt bei GitHub Pages (GitHub Inc., USA, ein Unternehmen von Microsoft). Beim Aufruf verarbeitet GitHub technisch nötige Daten wie die IP-Adresse in Server-Protokollen (<a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">Datenschutzerklärung von GitHub</a>). Beschwerden: <a href="https://www.dsb.gv.at/" target="_blank" rel="noopener noreferrer">Österreichische Datenschutzbehörde</a>.</p>
+    <p><b>Offenlegung nach § 25 Mediengesetz:</b> Medieninhaber: Mag. Harald Schmidt, Pressbaum. Nichtkommerzielles Lernangebot, privat erstellt (kein Angebot der Schule).</p>
+  </details>
+  <p>Erstellt von Mag. Harald Schmidt, Lehrer am Gymnasium Sacré Coeur Pressbaum · mit Unterstützung von <a href="https://claude.ai" target="_blank" rel="noopener noreferrer">Claude</a> (Anthropic).</p>
+</footer>
+</body>
+</html>
