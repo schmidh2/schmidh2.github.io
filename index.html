@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
 <title>Lernpfade</title>
 <meta name="description" content="Alle Lernpfade auf einen Blick: Deutsch, Mathematik, Englisch, Spanisch, Französisch, Digitale Grundbildung und der Textsortenatlas.">
 <meta name="apple-mobile-web-app-title" content="Lernpfade">
@@ -24,7 +26,7 @@ li{display:flex}
 .card:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--link);outline-offset:3px}
 .card strong{display:block;font-size:1.25rem;line-height:1.3}
 .card span{display:block;color:var(--soft);font-size:.95rem;margin-top:6px}
-.tipp{margin-top:28px;color:var(--soft);font-size:.95rem}
+.tipp{margin-bottom:20px;color:var(--soft);font-size:.9rem}
 footer{border-top:1px solid var(--line);margin-top:28px;padding:16px 0 40px;font-size:.88rem;color:var(--soft)}
 footer a{color:var(--link)}
 summary{cursor:pointer}
@@ -39,6 +41,8 @@ footer>p{margin-top:12px}
   <p>Wähle aus, was du üben möchtest.</p>
 </header>
 <main>
+  <p class="tipp" id="ipadtipp"><strong>Am iPad als App:</strong> In Safari auf das Teilen-Symbol tippen und „Zum Home-Bildschirm“ wählen. Am besten gleich am Anfang, denn die App speichert deinen Lernstand getrennt von Safari.</p>
+  <script>if (navigator.standalone || matchMedia('(display-mode: standalone)').matches) document.getElementById('ipadtipp').hidden = true;</script>
   <section aria-labelledby="us">
     <h2 id="us">Unterstufe</h2>
     <ul>
@@ -62,7 +66,6 @@ footer>p{margin-top:12px}
       <li><a class="card" style="--c:#8a5530" href="https://schmidh2.github.io/deutsch-unterstufe-lernpfad/krimi/"><strong>Der Fall Heiserer Hahn</strong><span>Deutsch-Krimi für die 1. und 2. Klasse: rätseln, singen und den Fall lösen</span></a></li>
     </ul>
   </section>
-  <p class="tipp">Tipp für das iPad: Teilen-Symbol antippen und „Zum Home-Bildschirm“ wählen, dann startest du alle Lernpfade mit einem Fingertipp.</p>
 </main>
 <footer>
   <details>
